@@ -8,6 +8,7 @@ Please note: It is a development version and must be used with caution.
 In the root folder, there is a file called revconfig.json.
 use ``` 'enable' : false``` to turn a widget off. Restart the app.
 
+```
 {
   "Widgets": [
     {
@@ -38,5 +39,4 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
       "Enable": true
     }
 }
-
-
+```
