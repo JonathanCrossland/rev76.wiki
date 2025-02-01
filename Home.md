@@ -2,6 +2,26 @@ Welcome to the rev76 wiki!
 
 Please note: It is a development version and must be used with caution.
 
+## Compiling
+
+Don't forget to restore nuget packages first.
+
+## Download Development builds
+
+Visit the Releases page and grab the zip file for the latest release.
+
+[Releases](https://github.com/JonathanCrossland/rev76/releases)
+
+Extract to a folder of your choice.
+
+Run Rev76.exe
+
+
+## Dependencies
+
+You will need .NET to run this application.
+[.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481)
+
 
 ## Hiding a Widget
 
