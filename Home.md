@@ -47,7 +47,10 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
       "Y": 929,
       "Width": 370,
       "Height": 230,
-      "Enable": true
+      "Enable": true,
+       "Settings": {
+        "Kind":  "relative"
+      }
     },
     {
       "Name": "Rev76Widget",
@@ -60,3 +63,7 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
     }
 }
 ```
+
+"Kind":  "relative" | "position"
+
+This shows either the relative cars in front and behind you or the cars positioned in front or behind your current position.
