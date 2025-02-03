@@ -72,5 +72,5 @@ NOTE: The X/Y is modified when you move the widget on screen. This allows you to
 ## Widgets
 
 [Tyre Widget](tyrewidget)
-[Pruol Widget](purplewidget)
+[Pruol Widget](purple-widget)
 
