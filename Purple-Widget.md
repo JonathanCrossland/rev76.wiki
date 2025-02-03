@@ -1,0 +1,1 @@
+The Purple Session Widget
