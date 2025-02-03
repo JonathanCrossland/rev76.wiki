@@ -23,7 +23,7 @@ You will need .NET to run this application.
 [.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481)
 
 
-## Hiding a Widget
+## RevConfig: Widget configuration
 
 In the root folder, there is a file called revconfig.json.
 use ``` 'enable' : false``` to turn a widget off. Restart the app.
