@@ -67,3 +67,7 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
 "Kind":  "relative" | "position"
 
 This shows either the relative cars in front and behind you or the cars positioned in front or behind your current position.
+
+NOTE: The X/Y is modified when you move the widget on screen. This allows you to maintain the last position or each widget.
+
+
