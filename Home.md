@@ -22,7 +22,6 @@ Run Rev76.exe
 You will need .NET to run this application.
 [.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481)
 
-
 ## RevConfig: Widget configuration
 
 In the root folder, there is a file called revconfig.json.
@@ -70,4 +69,8 @@ This shows either the relative cars in front and behind you or the cars position
 
 NOTE: The X/Y is modified when you move the widget on screen. This allows you to maintain the last position or each widget.
 
+## Widgets
+
+[Tyre Widget](tyrewidget)
+[Pruol Widget](purplewidget)
 
