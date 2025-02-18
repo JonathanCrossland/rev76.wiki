@@ -67,7 +67,13 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
 }
 ```
 
+*Purple Widget*
+
 "Kind":  "relative" | "position"
+
+*Tyre Widget*
+
+"Kind":  "extended" | "standard"
 
 This shows either the relative cars in front and behind you or the cars positioned in front or behind your current position.
 
