@@ -29,26 +29,29 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
 
 ```
 {
-  "Widgets": [
+   "Widgets": [
     {
       "Name": "TyreWidgetEx",
       "FPS": 10,
-      "X": 3990,
-      "Y": 916,
+      "X": 2852,
+      "Y": 941,
       "Width": 190,
       "Height": 265,
-      "Enable": true
+      "Enable": true,
+      "Settings": {
+        "Kind": "extended"
+      }
     },
     {
       "Name": "PurpleWidget",
-      "FPS": 2,
+      "FPS": 4,
       "X": 3086,
       "Y": 929,
-      "Width": 370,
-      "Height": 230,
+      "Width": 435,
+      "Height": 235,
       "Enable": true,
-       "Settings": {
-        "Kind":  "relative"
+      "Settings": {
+        "Kind": "relative"
       }
     },
     {
@@ -58,7 +61,8 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
       "Y": 400,
       "Width": 84,
       "Height": 84,
-      "Enable": true
+      "Enable": false,
+      "Settings": {}
     }
 }
 ```
