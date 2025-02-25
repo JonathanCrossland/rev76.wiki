@@ -31,39 +31,81 @@ use ``` 'enable' : false``` to turn a widget off. Restart the app.
 {
    "Widgets": [
     {
-      "Name": "TyreWidgetEx",
-      "FPS": 10,
-      "X": 2852,
-      "Y": 941,
-      "Width": 190,
-      "Height": 265,
-      "Enable": true,
-      "Settings": {
-        "Kind": "extended"
-      }
-    },
-    {
-      "Name": "PurpleWidget",
-      "FPS": 4,
-      "X": 3086,
-      "Y": 929,
-      "Width": 435,
-      "Height": 235,
-      "Enable": true,
-      "Settings": {
-        "Kind": "relative"
-      }
-    },
-    {
-      "Name": "Rev76Widget",
-      "FPS": 10,
-      "X": 100,
-      "Y": 400,
-      "Width": 84,
-      "Height": 84,
-      "Enable": false,
-      "Settings": {}
-    }
+  "Name": "TyreWidgetEx",
+  "FPS": 10,
+  "X": 2852,
+  "Y": 941,
+  "Width": 325,
+  "Height": 450,
+  "Enable": true,
+  "ShowInTaskBar": true,
+  "Scale": 0.75,
+  "Settings": {
+    "Kind": "extended"
+  }
+},
+{
+  "Name": "PurpleWidget",
+  "FPS": 4,
+  "X": 3086,
+  "Y": 929,
+  "Width": 435,
+  "Height": 235,
+  "Enable": true,
+  "ShowInTaskBar": true,
+  "Scale": 1.1,
+  "Settings": {
+    "Kind": "relative"
+  }
+},
+{
+  "Name": "LeaderboardWidget",
+  "FPS": 20,
+  "X": 1000,
+  "Y": 329,
+  "Width": 435,
+  "Height": 850,
+  "Enable": true,
+  "ShowInTaskBar": true,
+  "Scale": 1.5,
+  "Settings": {
+  }
+},
+{
+  "Name": "Rev76Widget",
+  "FPS": 10,
+  "X": 100,
+  "Y": 400,
+  "Width": 300,
+  "Height": 550,
+  "Enable": false,
+  "ShowInTaskBar": true,
+  "Scale": 1.3,
+  "Settings": {}
+},
+{
+  "Name": "FlagWidget",
+  "FPS": 10,
+  "X": 2348,
+  "Y": 132,
+  "Width": 320,
+  "Height": 70,
+  "Enable": true,
+  "Scale": 0.9,
+  "ShowInTaskBar": true,
+  "Settings": {}
+},
+{
+  "Name": "SetupOverlayWidget",
+  "FPS": 20,
+  "X": 1371,
+  "Y": 198,
+  "Width": 1800,
+  "Height": 1000,
+  "Enable": true,
+  "ShowInTaskBar": true,
+  "Scale": 1
+}
 }
 ```
 
