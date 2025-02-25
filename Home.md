@@ -127,5 +127,5 @@ NOTE: The X/Y is modified when you move the widget on screen. This allows you to
 - [Purple Widget](purple-widget)
 - [Leaderboard Widget](leaderboard-widget)
 - [Flags Widget](flags-widget)
-- [Setup Overlay Widget](setupoverlap-widget)
+- [Setup Overlay Widget](setup-overlay-widget)
 
