@@ -1,0 +1,1 @@
+Creates a window you can add in OBS and position to cover your setup, when streaming.
