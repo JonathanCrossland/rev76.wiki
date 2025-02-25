@@ -1,5 +1,7 @@
 The Purple Session Widget is a useful racing widget showing the car ahead and behind and thei purple lap time, last lap time and other useful info when competing.
 
+![PurpleSessionWidget](https://github.com/JonathanCrossland/rev76/blob/main/PurpleSessionWidget.jpg)
+
 ## 5 lap delta
 
 The last five laps are shown for each car (in front, yours and the car behind). 
