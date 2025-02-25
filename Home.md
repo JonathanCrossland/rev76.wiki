@@ -125,4 +125,7 @@ NOTE: The X/Y is modified when you move the widget on screen. This allows you to
 
 - [Tyre Widget](tyre-widget)
 - [Purple Widget](purple-widget)
+- [Leaderboard Widget](leaderboard-widget)
+- [Flags Widget](flags-widget)
+- [Setup Overlay Widget](setupoverlap-widget)
 
