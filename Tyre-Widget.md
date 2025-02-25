@@ -8,6 +8,8 @@ The top tyre panel, showing TC, brake bias and ABS can be switched on/off in the
 
 A yellow horizontal bar shows the brake bias, and a gray line shows where it was before you started to change it. A visual indicator that you have moved it.
 
+![tyrewidget](TyreWidget.jpg)
+
 ## Tyres
 
 The tyre widget shows
