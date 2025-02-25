@@ -2,6 +2,8 @@ Welcome to the rev76 wiki!
 
 Please note: It is a development version and must be used with caution.
 
+![Cover](https://github.com/JonathanCrossland/rev76/blob/main/cover.jpg)
+
 ## Compiling
 
 Don't forget to restore nuget packages first.
